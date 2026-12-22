@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #F4F6F9;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8FAFC;
+  --color-border-hairline: #E2E8F0;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748B;
+  --color-primary: #1D4ED8;
+  --color-primary-hover: #1E40AF;
+
+  --color-safe-ink: #047857;
+  --color-safe-bg: #ECFDF5;
+  --color-safe-border: #A7F3D0;
+
+  --color-suspicious-ink: #B45309;
+  --color-suspicious-bg: #FFFBEB;
+  --color-suspicious-border: #FDE68A;
+
+  --color-scam-ink: #BE123C;
+  --color-scam-bg: #FFF1F2;
+  --color-scam-border: #FECDD3;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-ink);
+  }
+
+  button,
+  a,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

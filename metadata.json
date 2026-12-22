@@ -1,0 +1,6 @@
+{
+  "name": "ScamCheck",
+  "description": "Mobile-friendly message risk analyzer that scores suspicious texts, emails, and chats with highlighted red flags and recommended actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
